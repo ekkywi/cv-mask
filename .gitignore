@@ -1,0 +1,22 @@
+# Local Python environment
+venv/
+__pycache__/
+*.pyc
+
+# Reproducible dataset caches
+dataset/**/labels.cache
+
+# Large downloadable/generated assets
+*.pt
+*.zip
+
+# Training artifacts that can be regenerated
+runs/**/weights/
+runs/**/results.csv
+runs/**/args.yaml
+
+# Keep result images from evaluation/testing in version control
+!grafik_evaluasi_metrik.png
+!runs/**/*.png
+!runs/**/*.jpg
+!runs/**/*.jpeg

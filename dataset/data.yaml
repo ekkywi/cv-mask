@@ -1,0 +1,15 @@
+names:
+- Incorrect_Mask
+- With_Mask
+- Without_Mask
+nc: 3
+path: /home/hexa/Projects/tugas3_cv_mask/dataset
+roboflow:
+  license: CC BY 4.0
+  project: mask-fwsyg
+  url: https://universe.roboflow.com/new-workspace-paj7w/mask-fwsyg/dataset/1
+  version: 1
+  workspace: new-workspace-paj7w
+test: test/images
+train: train/images
+val: valid/images
